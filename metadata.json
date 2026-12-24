@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard — Creator Talent & Media Agency",
+  "description": "Full-service creator representation, high-value brand partnerships, and editorial production for YouTube, Instagram, and TikTok talent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
